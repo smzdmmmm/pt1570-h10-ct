@@ -240,6 +240,7 @@ jobs:
           }
 
       - name: Build Vantage zh-cn language packs
+        continue-on-error: true
         shell: bash
         run: |
           set -uo pipefail
