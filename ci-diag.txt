@@ -1,0 +1,438 @@
+=== 提取的错误行 ===
+1377:Applying /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/generic/pending-6.18/670-ipv6-allow-rejecting-with-source-address-failed-policy.patch using plaintext: 
+1870:Applying /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/generic/pending-6.18/799-03-net-ethernet-mtk_wed-handle-a-failed-init_rx_buf.patch using plaintext: 
+7137:SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.csstidy-2021.06.13~707feaec.tar.zst.flock -c '  	/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/download.pl "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" "csstidy-2021.06.13~707feaec.tar.zst" "c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225" "" || (  /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/dl_github_archive.py --dl-dir="/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" --url="https://github.com/jow-/csstidy-cpp.git" --version="707feaec556c40c999514a598b1a1ea5b50826c6" --subdir="csstidy-2021.06.13~707feaec" --source="csstidy-2021.06.13~707feaec.tar.zst" --hash="c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225" --submodules  || ( 	echo "Checking out files from the git repository..."; mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && rm -rf csstidy-2021.06.13~707feaec && [ \! -d csstidy-2021.06.13~707feaec ] && git clone --filter=blob:none  https://github.com/jow-/csstidy-cpp.git csstidy-2021.06.13~707feaec && (cd csstidy-2021.06.13~707feaec && git checkout 707feaec556c40c999514a598b1a1ea5b50826c6) && export TAR_TIMESTAMP=`cd csstidy-2021.06.13~707feaec && git log -1 --no-show-signature --format='\''@%ct'\''` && echo "Generating formal git archive (apply .gitattributes rules)" && (cd csstidy-2021.06.13~707feaec && git config core.abbrev 8 && git archive --format=tar HEAD --output=../csstidy-2021.06.13~707feaec.tar.git) &&  tar --numeric-owner --owner=0 --group=0 --ignore-failed-read -C csstidy-2021.06.13~707feaec -f csstidy-2021.06.13~707feaec.tar.git -r .git .gitmodules 2>/dev/null  && rm -rf csstidy-2021.06.13~707feaec && mkdir csstidy-2021.06.13~707feaec && tar -C csstidy-2021.06.13~707feaec -xf csstidy-2021.06.13~707feaec.tar.git && (cd csstidy-2021.06.13~707feaec && git submodule update --init --recursive --  && rm -rf .git .gitmodules) && echo "Packing checkout..." && 	tar --numeric-owner --owner=0 --group=0 --mode=a-s --sort=name ${TAR_TIMESTAMP:+--mtime="$TAR_TIMESTAMP"} -c csstidy-2021.06.13~707feaec | 	zstd -T0 --ultra -20 -c > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/csstidy-2021.06.13~707feaec.tar.zst && mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/csstidy-2021.06.13~707feaec.tar.zst /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/ && rm -rf csstidy-2021.06.13~707feaec; );  )  && ( file_hash="$(/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/csstidy-2021.06.13~707feaec.tar.zst")"; [ "$file_hash" = "c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225" ] || [ "c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225" = "skip" ] || { echo "Hash mismatch for file csstidy-2021.06.13~707feaec.tar.zst: expected c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225, got $file_hash"; false; }; )    '
+10029:SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.luarocks-2.2.2.tar.zst.flock -c '  	/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/download.pl "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" "luarocks-2.2.2.tar.zst" "9b2f880e0ff57a0d7e3a9d8d5365c73e6f546891bc39d2c6ef4c3443a8ca4b45" "" || (  /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/dl_github_archive.py --dl-dir="/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" --url="https://github.com/keplerproject/luarocks" --version="v2.2.2" --subdir="luarocks-2.2.2" --source="luarocks-2.2.2.tar.zst" --hash="9b2f880e0ff57a0d7e3a9d8d5365c73e6f546891bc39d2c6ef4c3443a8ca4b45" --submodules  || ( 	echo "Checking out files from the git repository..."; mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && rm -rf luarocks-2.2.2 && [ \! -d luarocks-2.2.2 ] && git clone --filter=blob:none  https://github.com/keplerproject/luarocks luarocks-2.2.2 && (cd luarocks-2.2.2 && git checkout v2.2.2) && export TAR_TIMESTAMP=`cd luarocks-2.2.2 && git log -1 --no-show-signature --format='\''@%ct'\''` && echo "Generating formal git archive (apply .gitattributes rules)" && (cd luarocks-2.2.2 && git config core.abbrev 8 && git archive --format=tar HEAD --output=../luarocks-2.2.2.tar.git) &&  tar --numeric-owner --owner=0 --group=0 --ignore-failed-read -C luarocks-2.2.2 -f luarocks-2.2.2.tar.git -r .git .gitmodules 2>/dev/null  && rm -rf luarocks-2.2.2 && mkdir luarocks-2.2.2 && tar -C luarocks-2.2.2 -xf luarocks-2.2.2.tar.git && (cd luarocks-2.2.2 && git submodule update --init --recursive --  && rm -rf .git .gitmodules) && echo "Packing checkout..." && 	tar --numeric-owner --owner=0 --group=0 --mode=a-s --sort=name ${TAR_TIMESTAMP:+--mtime="$TAR_TIMESTAMP"} -c luarocks-2.2.2 | 	zstd -T0 --ultra -20 -c > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/luarocks-2.2.2.tar.zst && mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/luarocks-2.2.2.tar.zst /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/ && rm -rf luarocks-2.2.2; );  )  && ( file_hash="$(/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/luarocks-2.2.2.tar.zst")"; [ "$file_hash" = "9b2f880e0ff57a0d7e3a9d8d5365c73e6f546891bc39d2c6ef4c3443a8ca4b45" ] || [ "9b2f880e0ff57a0d7e3a9d8d5365c73e6f546891bc39d2c6ef4c3443a8ca4b45" = "skip" ] || { echo "Hash mismatch for file luarocks-2.2.2.tar.zst: expected 9b2f880e0ff57a0d7e3a9d8d5365c73e6f546891bc39d2c6ef4c3443a8ca4b45, got $file_hash"; false; }; )    '
+16552:curl: (22) The requested URL returned error: 404
+16554:Download failed.
+17094:bash: line 1: echo: write error: Broken pipe
+17624:SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.musl-fts-1.2.7.tar.xz.flock -c '  	/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/download.pl "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" "musl-fts-1.2.7.tar.xz" "29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb" "" || (  /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/dl_github_archive.py --dl-dir="/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" --url="https://github.com/pullmoll/musl-fts.git" --version="0bde52df588e8969879a2cae51c3a4774ec62472" --subdir="musl-fts-1.2.7" --source="musl-fts-1.2.7.tar.xz" --hash="29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb" --submodules  || ( 	echo "Checking out files from the git repository..."; mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && rm -rf musl-fts-1.2.7 && [ \! -d musl-fts-1.2.7 ] && git clone --filter=blob:none  https://github.com/pullmoll/musl-fts.git musl-fts-1.2.7 && (cd musl-fts-1.2.7 && git checkout 0bde52df588e8969879a2cae51c3a4774ec62472) && export TAR_TIMESTAMP=`cd musl-fts-1.2.7 && git log -1 --no-show-signature --format='\''@%ct'\''` && echo "Generating formal git archive (apply .gitattributes rules)" && (cd musl-fts-1.2.7 && git config core.abbrev 8 && git archive --format=tar HEAD --output=../musl-fts-1.2.7.tar.git) &&  tar --numeric-owner --owner=0 --group=0 --ignore-failed-read -C musl-fts-1.2.7 -f musl-fts-1.2.7.tar.git -r .git .gitmodules 2>/dev/null  && rm -rf musl-fts-1.2.7 && mkdir musl-fts-1.2.7 && tar -C musl-fts-1.2.7 -xf musl-fts-1.2.7.tar.git && (cd musl-fts-1.2.7 && git submodule update --init --recursive --  && rm -rf .git .gitmodules) && echo "Packing checkout..." && 	tar --numeric-owner --owner=0 --group=0 --mode=a-s --sort=name ${TAR_TIMESTAMP:+--mtime="$TAR_TIMESTAMP"} -c musl-fts-1.2.7 | 	xz -zc -7e > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/musl-fts-1.2.7.tar.xz && mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/musl-fts-1.2.7.tar.xz /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/ && rm -rf musl-fts-1.2.7; );  )  && ( file_hash="$(/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/musl-fts-1.2.7.tar.xz")"; [ "$file_hash" = "29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb" ] || [ "29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb" = "skip" ] || { echo "Hash mismatch for file musl-fts-1.2.7.tar.xz: expected 29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb, got $file_hash"; false; }; )    '
+18390:SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.ucert-2025.10.03~57270b24.tar.zst.flock -c '  	/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/download.pl "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl" "ucert-2025.10.03~57270b24.tar.zst" "a926fefa957f42c40caa9f8592f4c63a0a56af9094a9995eb0dfc5d82c9591cf" "" || (  	echo "Checking out files from the git repository..."; mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl && rm -rf ucert-2025.10.03~57270b24 && [ \! -d ucert-2025.10.03~57270b24 ] && git clone --filter=blob:none  https://git.openwrt.org/project/ucert.git ucert-2025.10.03~57270b24 && (cd ucert-2025.10.03~57270b24 && git checkout 57270b247c91f003db6e3ba1a71d6d1fa5710fef) && export TAR_TIMESTAMP=`cd ucert-2025.10.03~57270b24 && git log -1 --no-show-signature --format='\''@%ct'\''` && echo "Generating formal git archive (apply .gitattributes rules)" && (cd ucert-2025.10.03~57270b24 && git config core.abbrev 8 && git archive --format=tar HEAD --output=../ucert-2025.10.03~57270b24.tar.git) &&  tar --numeric-owner --owner=0 --group=0 --ignore-failed-read -C ucert-2025.10.03~57270b24 -f ucert-2025.10.03~57270b24.tar.git -r .git .gitmodules 2>/dev/null  && rm -rf ucert-2025.10.03~57270b24 && mkdir ucert-2025.10.03~57270b24 && tar -C ucert-2025.10.03~57270b24 -xf ucert-2025.10.03~57270b24.tar.git && (cd ucert-2025.10.03~57270b24 && git submodule update --init --recursive --  && rm -rf .git .gitmodules) && echo "Packing checkout..." && 	tar --numeric-owner --owner=0 --group=0 --mode=a-s --sort=name ${TAR_TIMESTAMP:+--mtime="$TAR_TIMESTAMP"} -c ucert-2025.10.03~57270b24 | 	zstd -T0 --ultra -20 -c > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/ucert-2025.10.03~57270b24.tar.zst && mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/dl/ucert-2025.10.03~57270b24.tar.zst /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/ && rm -rf ucert-2025.10.03~57270b24;  )  && ( file_hash="$(/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/dl/ucert-2025.10.03~57270b24.tar.zst")"; [ "$file_hash" = "a926fefa957f42c40caa9f8592f4c63a0a56af9094a9995eb0dfc5d82c9591cf" ] || [ "a926fefa957f42c40caa9f8592f4c63a0a56af9094a9995eb0dfc5d82c9591cf" = "skip" ] || { echo "Hash mismatch for file ucert-2025.10.03~57270b24.tar.zst: expected a926fefa957f42c40caa9f8592f4c63a0a56af9094a9995eb0dfc5d82c9591cf, got $file_hash"; false; }; )    '
+18402:curl: (22) The requested URL returned error: 403
+18403:Download failed.
+18417:curl: (22) The requested URL returned error: 404
+18418:Download failed.
+18653:-- Check size of __int64 - failed
+18673:-- Check size of __int32 - failed
+18723:-- Check size of __uint32 - failed
+18731:-- Check size of __uint16 - failed
+18738:-- Check size of __uint8 - failed
+18745:-- Check size of SSIZE_T - failed
+19088:WARNING: The `change-id` is missing in the `bootstrap.toml`. This means that you will not be able to track the major changes made to the bootstrap configurations.
+20469:**********************************************************************
+20470:***                                                                ***
+20471:***   OpenSSL has been successfully configured                     ***
+20472:***                                                                ***
+20473:***   If you encounter a problem while building, please open an    ***
+20474:***   issue on GitHub <https://github.com/openssl/openssl/issues>  ***
+20475:***   and include the output from the following command:           ***
+20476:***                                                                ***
+20477:***       perl configdata.pm --dump                                ***
+20478:***                                                                ***
+20479:***   (If you are new to OpenSSL, you might want to consult the    ***
+20480:***   'Troubleshooting' section in the INSTALL.md file first)      ***
+20481:***                                                                ***
+20482:**********************************************************************
+26032:*** Installing runtime libraries
+26035:*** Installing development files
+26344:*** Installing engines
+26348:*** Installing modules
+26358:*** Installing runtime programs
+27038:ninja: build stopped: subcommand failed.
+27044:build script failed, must exit now
+27049:make[3]: *** [Makefile:112: /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/host/rustc-1.96.1-src/.built] Error 1
+27052:    ERROR: package/feeds/packages/rust [host] failed to build.
+27053:make[2]: *** [package/Makefile:255: package/feeds/packages/rust/host/compile] Error 1
+27054:make[2]: *** Waiting for unfinished jobs....
+31884:make[1]: *** [package/Makefile:251: /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+31886:make: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/toplevel.mk:272: world] Error 2
+
+=== build.log 末尾 300 行 ===
+cmd/vendor/golang.org/x/mod/internal/lazyregexp
+cmd/go/internal/base
+cmd/vendor/golang.org/x/mod/module
+container/list
+crypto/rand
+cmd/vendor/golang.org/x/mod/modfile
+crypto/aes
+crypto/des
+crypto/internal/fips140/nistec/fiat
+cmd/go/internal/cache
+crypto/internal/fips140/edwards25519/field
+crypto/internal/boring/bbig
+cmd/go/internal/gover
+crypto/internal/fips140/bigmod
+crypto/sha512
+encoding/asn1
+vendor/golang.org/x/crypto/cryptobyte/asn1
+crypto/internal/fips140/edwards25519
+crypto/internal/fips140/nistec
+crypto/internal/fips140/ed25519
+vendor/golang.org/x/crypto/cryptobyte
+crypto/ed25519
+crypto/internal/fips140/hkdf
+crypto/internal/fips140/mlkem
+crypto/internal/fips140/tls12
+crypto/internal/fips140/tls13
+vendor/golang.org/x/crypto/internal/alias
+vendor/golang.org/x/crypto/chacha20
+vendor/golang.org/x/crypto/internal/poly1305
+vendor/golang.org/x/sys/cpu
+crypto/md5
+vendor/golang.org/x/crypto/chacha20poly1305
+crypto/rc4
+crypto/internal/fips140/rsa
+crypto/sha1
+crypto/internal/fips140/ecdh
+crypto/elliptic
+crypto/ecdh
+crypto/internal/fips140/ecdsa
+crypto/internal/hpke
+crypto/rsa
+crypto/tls/internal/fips140tls
+crypto/ecdsa
+crypto/dsa
+crypto/x509/pkix
+encoding/pem
+vendor/golang.org/x/net/dns/dnsmessage
+internal/nettrace
+internal/singleflight
+vendor/golang.org/x/text/transform
+vendor/golang.org/x/text/unicode/bidi
+vendor/golang.org/x/text/unicode/norm
+net
+vendor/golang.org/x/text/secure/bidirule
+vendor/golang.org/x/net/http2/hpack
+mime
+vendor/golang.org/x/net/idna
+mime/quotedprintable
+net/http/internal
+net/http/internal/ascii
+encoding/xml
+internal/trace/traceviewer/format
+cmd/go/internal/trace
+cmd/go/internal/search
+cmd/internal/robustio
+cmd/vendor/golang.org/x/mod/sumdb/note
+cmd/vendor/golang.org/x/mod/sumdb/tlog
+cmd/vendor/golang.org/x/mod/sumdb/dirhash
+cmd/vendor/golang.org/x/mod/zip
+cmd/go/internal/imports
+crypto/x509
+net/textproto
+vendor/golang.org/x/net/http/httpproxy
+cmd/go/internal/modindex
+vendor/golang.org/x/net/http/httpguts
+mime/multipart
+cmd/go/internal/mvs
+internal/lazytemplate
+cmd/vendor/golang.org/x/sync/errgroup
+cmd/vendor/golang.org/x/telemetry/internal/crashmonitor
+cmd/vendor/golang.org/x/telemetry/internal/config
+cmd/vendor/golang.org/x/telemetry/internal/configstore
+cmd/go/internal/doc
+cmd/go/internal/help
+cmd/vendor/golang.org/x/sync/semaphore
+cmd/vendor/golang.org/x/sys/unix
+cmd/go/internal/cmdflag
+cmd/internal/test2json
+crypto/tls
+debug/buildinfo
+cmd/go/internal/version
+cmd/go/internal/test/internal/genflags
+internal/txtar
+cmd/internal/script
+internal/testenv
+net/http/internal/testcert
+cmd/gofmt
+cmd/vendor/golang.org/x/arch/arm/armasm
+cmd/vendor/golang.org/x/arch/arm64/arm64asm
+cmd/vendor/golang.org/x/arch/loong64/loong64asm
+cmd/vendor/golang.org/x/arch/ppc64/ppc64asm
+net/http/httptrace
+net/http
+cmd/vendor/golang.org/x/arch/riscv64/riscv64asm
+cmd/vendor/golang.org/x/arch/s390x/s390xasm
+cmd/vendor/golang.org/x/arch/x86/x86asm
+cmd/internal/osinfo
+cmd/internal/script/scripttest
+cmd/internal/disasm
+cmd/link/internal/dwtest
+cmd/nm
+cmd/objdump
+cmd/pack
+embed
+cmd/vendor/github.com/google/pprof/internal/elfexec
+cmd/vendor/github.com/google/pprof/profile
+cmd/vendor/github.com/ianlancetaylor/demangle
+cmd/vendor/github.com/google/pprof/internal/measurement
+cmd/vendor/github.com/google/pprof/internal/graph
+cmd/go/internal/web/intercept
+cmd/vendor/golang.org/x/mod/sumdb
+cmd/go/internal/auth
+cmd/vendor/golang.org/x/telemetry/internal/upload
+cmd/go/internal/web
+net/http/cgi
+cmd/vendor/golang.org/x/telemetry
+cmd/internal/telemetry
+cmd/go/internal/telemetrycmd
+net/http/httputil
+cmd/go/internal/modfetch/codehost
+cmd/go/internal/vcs
+cmd/go/internal/vcweb
+net/http/httptest
+cmd/vendor/github.com/google/pprof/internal/plugin
+cmd/go/internal/modfetch
+cmd/go/internal/modinfo
+cmd/vendor/github.com/google/pprof/internal/binutils
+cmd/go/internal/vcweb/vcstest
+cmd/vendor/github.com/google/pprof/internal/report
+cmd/vendor/github.com/google/pprof/internal/symbolz
+cmd/vendor/github.com/google/pprof/internal/symbolizer
+cmd/vendor/github.com/google/pprof/internal/transport
+cmd/go/internal/fips140
+cmd/go/internal/modload
+cmd/vendor/github.com/google/pprof/third_party/svgpan
+cmd/vendor/golang.org/x/term
+cmd/vendor/github.com/google/pprof/internal/driver
+cmd/test2json
+internal/trace/event
+internal/trace/event/go122
+internal/trace/version
+internal/trace/internal/oldtrace
+internal/trace
+cmd/vendor/github.com/google/pprof/driver
+cmd/pprof
+cmd/go/internal/load
+cmd/go/internal/telemetrystats
+internal/trace/raw
+internal/trace/traceviewer
+net/http/pprof
+cmd/go/internal/work
+cmd/go/internal/fmtcmd
+cmd/trace
+cmd/vendor/golang.org/x/text/internal/tag
+cmd/vendor/golang.org/x/text/internal/language
+cmd/compile/internal/liveness
+cmd/vendor/golang.org/x/text/internal/language/compact
+cmd/vendor/golang.org/x/text/language
+cmd/compile/internal/ssagen
+cmd/vendor/golang.org/x/text/internal
+cmd/vendor/golang.org/x/text/transform
+cmd/vendor/golang.org/x/text/unicode/norm
+cmd/go/internal/envcmd
+cmd/go/internal/bug
+cmd/go/internal/clean
+cmd/go/internal/fix
+cmd/go/internal/generate
+cmd/go/internal/list
+cmd/go/internal/run
+cmd/go/internal/test
+cmd/go/internal/toolchain
+cmd/go/internal/tool
+cmd/go/internal/modcmd
+cmd/go/internal/modget
+cmd/go/internal/vet
+cmd/go/internal/workcmd
+cmd/vendor/golang.org/x/text/cases
+cmd/vendor/golang.org/x/telemetry/counter/countertest
+go/types
+cmd/go
+cmd/vendor/rsc.io/markdown
+cmd/compile/internal/amd64
+cmd/compile/internal/arm
+cmd/compile/internal/arm64
+cmd/compile/internal/dwarfgen
+cmd/compile/internal/walk
+cmd/compile/internal/noder
+cmd/compile/internal/loong64
+cmd/compile/internal/mips
+cmd/compile/internal/mips64
+cmd/compile/internal/ppc64
+cmd/compile/internal/riscv64
+cmd/compile/internal/s390x
+cmd/compile/internal/pkginit
+cmd/compile/internal/wasm
+cmd/compile/internal/x86
+cmd/vendor/golang.org/x/build/relnote
+cmd/vendor/golang.org/x/tools/go/analysis
+cmd/compile/internal/gc
+encoding/gob
+cmd/vendor/golang.org/x/tools/go/ast/inspector
+cmd/vendor/golang.org/x/tools/internal/analysisinternal
+cmd/vendor/golang.org/x/tools/go/analysis/passes/inspect
+cmd/vendor/golang.org/x/tools/internal/aliases
+cmd/vendor/golang.org/x/tools/go/analysis/passes/internal/analysisutil
+cmd/vendor/golang.org/x/tools/internal/typeparams
+cmd/vendor/golang.org/x/tools/internal/versions
+cmd/vendor/golang.org/x/tools/go/analysis/passes/asmdecl
+cmd/vendor/golang.org/x/tools/go/analysis/passes/assign
+cmd/vendor/golang.org/x/tools/go/types/typeutil
+cmd/vendor/golang.org/x/tools/go/analysis/passes/bools
+cmd/vendor/golang.org/x/tools/go/analysis/passes/buildtag
+cmd/vendor/golang.org/x/tools/go/analysis/passes/cgocall
+cmd/vendor/golang.org/x/tools/go/analysis/passes/composite
+cmd/vendor/golang.org/x/tools/go/analysis/passes/appends
+cmd/vendor/golang.org/x/tools/go/analysis/passes/atomic
+cmd/vendor/golang.org/x/tools/go/analysis/passes/copylock
+cmd/vendor/golang.org/x/tools/go/cfg
+cmd/vendor/golang.org/x/tools/go/analysis/passes/defers
+cmd/vendor/golang.org/x/tools/go/analysis/passes/directive
+cmd/vendor/golang.org/x/tools/go/analysis/passes/errorsas
+cmd/vendor/golang.org/x/tools/go/analysis/passes/ctrlflow
+cmd/vendor/golang.org/x/tools/go/analysis/passes/framepointer
+cmd/vendor/golang.org/x/tools/internal/stdlib
+cmd/vendor/golang.org/x/tools/go/analysis/passes/ifaceassert
+cmd/vendor/golang.org/x/tools/go/analysis/passes/lostcancel
+cmd/vendor/golang.org/x/tools/go/analysis/internal/analysisflags
+cmd/vendor/golang.org/x/tools/go/analysis/passes/nilfunc
+cmd/vendor/golang.org/x/tools/go/analysis/passes/printf
+cmd/vendor/golang.org/x/tools/go/analysis/passes/shift
+cmd/vendor/golang.org/x/tools/go/analysis/passes/sigchanyzer
+cmd/vendor/golang.org/x/tools/go/analysis/passes/stdmethods
+cmd/vendor/golang.org/x/tools/go/analysis/passes/stringintconv
+cmd/vendor/golang.org/x/tools/go/analysis/passes/structtag
+cmd/vendor/golang.org/x/tools/go/analysis/passes/testinggoroutine
+cmd/vendor/golang.org/x/tools/go/analysis/passes/tests
+cmd/vendor/golang.org/x/tools/go/analysis/passes/timeformat
+cmd/vendor/golang.org/x/tools/go/analysis/passes/unreachable
+cmd/vendor/golang.org/x/tools/go/analysis/passes/unsafeptr
+cmd/vendor/golang.org/x/tools/go/analysis/passes/unusedresult
+go/internal/gccgoimporter
+go/internal/gcimporter
+go/internal/srcimporter
+cmd/vendor/golang.org/x/tools/internal/bisect
+go/importer
+cmd/vendor/golang.org/x/tools/internal/typesinternal
+cmd/vendor/golang.org/x/tools/go/analysis/passes/httpresponse
+cmd/vendor/golang.org/x/tools/go/analysis/passes/loopclosure
+cmd/vendor/golang.org/x/tools/go/analysis/passes/slog
+cmd/vendor/golang.org/x/tools/go/analysis/passes/stdversion
+cmd/vendor/golang.org/x/tools/go/analysis/passes/unmarshal
+cmd/vendor/golang.org/x/tools/go/types/objectpath
+cmd/vendor/golang.org/x/tools/internal/facts
+cmd/vendor/golang.org/x/tools/go/analysis/unitchecker
+cmd/vet
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/.built
+rm -f "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/bin/go-strip-helper"
+rm -rf "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/openwrt"
+rm -rf "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap"
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap"
+cp -fpR "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/api" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/"
+install -m0644 -p "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/go.env" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/"
+install -m0644 -p "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/VERSION" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/"
+for file in CONTRIBUTING.md LICENSE PATENTS README.md SECURITY.md; do if [ -f "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/$file" ]; then install -m0644 -p "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/$file" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/" ; fi ; done
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/bin"
+install -m0755 -p "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/bin"/* "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/bin/"
+if [ -d "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/pkg/linux_amd64" ]; then install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg" ; cp -fpR "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/pkg/linux_amd64" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg/" ; fi
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg/tool/linux_amd64"
+install -m0755 -p "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/pkg/tool/linux_amd64"/* "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg/tool/linux_amd64/"
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap"
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/src"; cd "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/src" && find . ! -type d -a \( ! -name '*.bat' -a ! -name '*.rc' \) -print0 | cpio --make-directories --null --pass-through --unconditional "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/src/"
+220381 blocks
+if [ -d "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/pkg/include" ]; then install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg" ; cp -fpR "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/pkg/include" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg/" ; fi
+rm -rf "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/pkg/linux/amd64"
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/bin"
+install -m0755 ../go-strip-helper "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/bin"
+install -d -m0755 "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/openwrt"
+install -m0755 ../go-gcc-helper "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/openwrt"
+ln -sf go-gcc-helper "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/openwrt/gcc"
+ln -sf go-gcc-helper "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/lib/go-bootstrap/openwrt/g++"
+find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/lib -name '*.la' | xargs -r rm -f;
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/stamp
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/hostpkg/go-1.24.13/.built
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/hostpkg/stamp/.golang-bootstrap_installed 
+make[3]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/feeds/packages/lang/golang/golang-bootstrap'
+time: package/feeds/packages/golang-bootstrap/host-compile#1589.02#234.60#735.71
+make[2]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[1]: *** [package/Makefile:251: /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+make[1]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/toplevel.mk:272: world] Error 2
+
+=== bin 目录结构 ===
+bin
+bin/packages
+bin/packages/aarch64_cortex-a53
+bin/packages/aarch64_cortex-a53/packages
+bin/packages/aarch64_cortex-a53/packages/libminiupnpc-2.3.3-r1.apk
+bin/packages/aarch64_cortex-a53/packages/libnetfilter-cttimeout1-1.0.0-r2.apk
+bin/packages/aarch64_cortex-a53/packages/libnatpmp1-20230423-r2.apk
+bin/packages/aarch64_cortex-a53/packages/libnetfilter-cthelper0-1.0.0-r2.apk
+bin/packages/aarch64_cortex-a53/luci
+bin/packages/aarch64_cortex-a53/luci/luci-lib-uqr-26.349.10252~5ee584a.apk
+bin/packages/aarch64_cortex-a53/luci/luci-proto-ipv6-26.349.10252~5ee584a.apk
+bin/packages/aarch64_cortex-a53/luci/luci-proto-ppp-26.349.10252~5ee584a.apk
+bin/packages/aarch64_cortex-a53/base
+bin/packages/aarch64_cortex-a53/base/libnfnetlink0-1.0.2-r1.apk
+bin/packages/aarch64_cortex-a53/base/libopenssl-conf-3.5.9-r2.apk
+bin/packages/aarch64_cortex-a53/base/jansson4-2.15.1-r1.apk
+bin/packages/aarch64_cortex-a53/base/libmnl0-1.0.5-r2.apk
+bin/packages/aarch64_cortex-a53/base/openssl-util-3.5.9-r2.apk
+bin/packages/aarch64_cortex-a53/base/openwrt-keyring-2025.12.11~14e1f88b-r1.apk
+bin/packages/aarch64_cortex-a53/base/libopenssl3-3.5.9-r2.apk
+bin/targets
+bin/targets/rtl9617c
+bin/targets/rtl9617c/generic
+bin/targets/rtl9617c/generic/config.buildinfo
+bin/targets/rtl9617c/generic/feeds.buildinfo
+bin/targets/rtl9617c/generic/version.buildinfo
+bin/targets/rtl9617c/generic/packages
+
+=== 关键 .config 行 ===
+CONFIG_TARGET_rtl9617c=y
+CONFIG_TARGET_rtl9617c_generic=y
+CONFIG_TARGET_MULTI_PROFILE=y
+CONFIG_TARGET_PER_DEVICE_ROOTFS=y
+CONFIG_TARGET_DEVICE_rtl9617c_generic_DEVICE_youhua_pt1570_h10_ct_2p5g=y
+CONFIG_TARGET_DEVICE_PACKAGES_rtl9617c_generic_DEVICE_youhua_pt1570_h10_ct_2p5g=""
+CONFIG_PACKAGE_fitblk=m
+CONFIG_PACKAGE_rtl9617c-wfo-firmware=m
+CONFIG_PACKAGE_kmod-rtw89=m
+CONFIG_PACKAGE_kmod-rtw89-8192xbe=m
+CONFIG_PACKAGE_kmod-rtw89-8852ce=m
+CONFIG_PACKAGE_kmod-rtw89-pci=m
+CONFIG_PACKAGE_wpad-mbedtls=m
+CONFIG_PACKAGE_rtl9617c-pe-offload=m
+CONFIG_PACKAGE_rtl9617c-pon-control=m
+
+=== logs/ 明细（BUILD_LOG） ===
+logs/tools/xxhash/download.txt
+logs/tools/dosfstools/download.txt
+logs/tools/util-linux/download.txt
+logs/tools/libtool/download.txt
+logs/tools/elfutils/download.txt
+logs/tools/automake/download.txt
+logs/tools/expat/download.txt
+logs/tools/mtd-utils/download.txt
+logs/tools/lzma/download.txt
+logs/tools/padjffs2/download.txt
+logs/tools/cmake/download.txt
+logs/tools/firmware-utils/download.txt
+logs/tools/make-ext4fs/download.txt
+logs/tools/erofs-utils/download.txt
+logs/tools/missing-macros/download.txt
+logs/tools/mtools/download.txt
+logs/tools/cpio/download.txt
+logs/tools/bc/download.txt
+logs/tools/gnulib/download.txt
+logs/tools/flex/download.txt
+logs/tools/zip/download.txt
+logs/tools/squashfs4/download.txt
+logs/tools/zstd/download.txt
+logs/tools/autoconf-archive/download.txt
+logs/tools/mkimage/download.txt
+logs/tools/fakeroot/download.txt
+logs/tools/m4/download.txt
+logs/tools/findutils/download.txt
+logs/tools/sstrip/download.txt
+logs/tools/xz/download.txt
+logs/tools/e2fsprogs/download.txt
+logs/tools/pkgconf/download.txt
+logs/tools/ninja/download.txt
+logs/tools/flock/download.txt
+logs/tools/mpfr/download.txt
+logs/tools/libdeflate/download.txt
+logs/tools/ccache/download.txt
+logs/tools/quilt/download.txt
+logs/tools/mpc/download.txt
+logs/tools/bison/download.txt
