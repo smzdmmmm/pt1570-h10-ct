@@ -80,6 +80,8 @@ jobs:
           find . -mindepth 1 -maxdepth 1 -exec rm -rf {} +
           git clone --depth 1 --branch "${GITHUB_REF_NAME}" \
             "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+             git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+             git remote get-url origin
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git log --oneline -3
 
